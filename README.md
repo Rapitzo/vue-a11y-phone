@@ -92,7 +92,7 @@ const phoneRef = ref<InstanceType<typeof Vue3PhoneInput>>();
 
 phoneRef.value?.focus();
 phoneRef.value?.blur();
-phoneRef.value?.validate(); // boolean — current validity
+phoneRef.value?.validate(); // boolean: current validity
 ```
 
 ## Helpers
@@ -146,7 +146,7 @@ All styles use CSS custom properties. Override any `--v3pi-*` variable to custom
 
 This component is built for WCAG 2.2 AA compliance:
 
-- Native `<input type="tel">` — no fake inputs or masking
+- Native `<input type="tel">`, no fake inputs or masking
 - Real `<button>` for the country selector with `aria-expanded`, `aria-haspopup`, and `aria-controls`
 - WAI-ARIA combobox pattern for country search (`role="combobox"`, `aria-autocomplete`, `aria-activedescendant`)
 - `role="listbox"` and `role="option"` with `aria-selected` for country list
@@ -156,7 +156,7 @@ This component is built for WCAG 2.2 AA compliance:
 - `aria-invalid` support for validation states
 - Full keyboard navigation: Arrow keys, Enter, Escape, Tab
 - `:focus-visible` outlines on all interactive elements
-- Unique IDs per instance — safe to use multiple components on one page
+- Unique IDs per instance, so multiple components can sit on one page safely
 
 ## Keyboard navigation
 
@@ -182,7 +182,7 @@ import type { Country, CountryMeta, Vue3PhoneInputProps, Vue3PhoneInputEmits } f
 
 ## Browser support
 
-The component targets evergreen browsers (Chrome, Firefox, Safari, Edge). It uses `Intl.DisplayNames` for native country names — older browsers fall back to the English name.
+The component targets evergreen browsers (Chrome, Firefox, Safari, Edge). It uses `Intl.DisplayNames` for native country names; older browsers fall back to the English name.
 
 ## Contributing
 
